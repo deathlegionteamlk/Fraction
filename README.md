@@ -273,3 +273,7 @@ MIT — see `LICENSE`. No telemetry. No vendor dependency. Runs entirely on your
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=4000&pause=1000&color=06B6D4&center=true&vCenter=true&width=560&lines=Give+it+a+goal.+Get+back+a+deliverable.;Five+agents.+One+framework.+Your+machine.;💀+Built+by+Death+Legion+Team." alt="Footer typing"/>
 
 </div>
+
+<!-- DL Code Badge -->
+![Status](https://img.shields.io/badge/status-active-success?style=flat-square)
+
